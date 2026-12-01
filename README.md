@@ -12,7 +12,7 @@
 
 *Aura não é apenas um chatbot. É uma presença digital projetada para oferecer interações reflexivas, empáticas e humanizadas — envolta em uma interface orgânica que respira, pensa e responde.*
 
-[Demo ao Vivo](https://e-livam.github.io/Aura/#) • [Começar](#-início-rápido) • [Personalizar](#-personalização) • [Contribuir](#-contribuindo)
+[Demo ao Vivo](https://e-livam.github.io/Aura/#) 
 
 </div>
 
