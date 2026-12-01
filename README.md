@@ -73,26 +73,7 @@ Ao invés de bolhas de chat convencionais, Aura utiliza:
 - Um navegador moderno (Chrome, Firefox, Safari, Edge)
 - Uma chave de API do [AI Horde](https://aihorde.net) (gratuita)
 
-### Executando localmente
 
-```bash
-# 1. Clone o repositório
-git clone https://github.com/seu-usuario/aura-chatbot.git
-cd aura-chatbot
-
-# 2. Abra o arquivo no navegador
-# Opção A: diretamente
-open index.html
-
-# Opção B: com um servidor local (recomendado)
-npx serve .
-# ou
-python -m http.server 8000
-```
-
-Acesse `http://localhost:8000` (ou a porta indicada) e comece a conversar com a Aura.
-
----
 
 ## 📦 Deploy no GitHub Pages
 
